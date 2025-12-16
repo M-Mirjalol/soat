@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- ------------SOAT---------------- -->
+    <div class="time-box">
+        <h1>Time of Uzbekistan</h1>
+        <p id="clock" class="digital-clock">00:00:00</p>
+    </div>
+     <!-- ----------------CALCULATOR------------------- -->
+    <div class="action-area">
+        <button id="show-btn" class="primary-btn">
+            <i class="fa-solid fa-calculator"></i> Kalkulyator
+        </button>
+    </div>
+    <div class="calc-modal hidden" id="modal">
+        <div class="calc-header">
+            <h2>Kalkulyator</h2>
+            <button id="close-btn" class="icon-btn">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <input id="natija" class="calc-screen" readonly>
+
+        <div class="calc-grid">
+            <button class="opv-btn" id="ochrish">C</button>
+            <button class="op-btn" id="backspace">⌫</button>
+            <button class="op-btn" data-val="/">÷</button>
+            <button class="op-btn" data-val="*">x</button>
+
+            <button data-val="7">7</button>
+            <button data-val="8">8</button>
+            <button data-val="9">9</button>
+            <button class="op-btn" data-val="-">-</button>
+
+            <button data-val="4">4</button>
+            <button data-val="5">5</button>
+            <button data-val="6">6</button>
+            <button class="op-btn" data-val="+">+</button>
+
+            <button data-val="1">1</button>
+            <button data-val="2">2</button>
+            <button data-val="3">3</button>
+            <button class="equal-btn" id="barobar">=</button>
+
+            <button class="zero-btn" data-val="0">0</button>
+            <button data-val=".">.</button>
+        </div>
+    </div>
+
+    <div class="backdrop hidden" id="overlay"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
